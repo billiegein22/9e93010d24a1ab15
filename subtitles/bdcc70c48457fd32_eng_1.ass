@@ -1,0 +1,260 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Episode_Title,Times New Roman,24,&H00FFFFFF,&H000000FF,&H64FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.66,0:00:09.94,Main,KAI,0000,0000,0000,,Are you all right, Rinne?
+Dialogue: 0,0:00:11.39,0:00:13.07,Main,RINNE,0000,0000,0000,,I just remembered...
+Dialogue: 0,0:00:13.07,0:00:17.14,Main,RINNE,0000,0000,0000,,Sid was fighting that thing \Nwhile protecting me.
+Dialogue: 0,0:00:26.75,0:00:27.68,Flashback,SID {flashback},0000,0000,0000,,Rinne!
+Dialogue: 0,0:00:32.63,0:00:34.47,Flashback,SID {flashback},0000,0000,0000,,Were you the ones who did this?!
+Dialogue: 0,0:00:50.49,0:00:53.58,Main,RINNE,0000,0000,0000,,But I ended up getting captured, and...
+Dialogue: 0,0:00:55.11,0:00:57.78,Main,RINNE,0000,0000,0000,,I don't want to be alone again!
+Dialogue: 0,0:00:57.78,0:00:59.45,Main,KAI,0000,0000,0000,,I won't let that happen.
+Dialogue: 0,0:01:02.76,0:01:03.96,Main,KAI,0000,0000,0000,,You have me.
+Dialogue: 0,0:01:16.26,0:01:20.81,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(250,0)\pos(320,330)\fnArial\bord0\c&HFFFFFF&\3c&HF3E65F&\shad1.5\fs26\fscy130\4c&H808080&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\blur2\shad0}Me {\3c&HF3E65F&\blur0\bord0\shad1.5}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\blur2\shad0}World{\3c&HF3E65F&\blur0\bord0\shad1.5}?
+Dialogue: 0,0:02:35.05,0:02:40.01,Episode_Title,CAPTION,0000,0000,0000,,{\fad(425,0)\blur6\pos(320,300)}Episode 12\N"Those Who Shatter the Endless Cycle\Nof World Reincarnation"
+Dialogue: 0,0:02:44.15,0:02:46.68,Italics,ARSLA SOLAKA {M},0000,0000,0000,,I'm sorry, Sid.
+Dialogue: 0,0:02:48.14,0:02:53.37,Italics,ARSLA SOLAKA {M},0000,0000,0000,,Kai, I would have wanted to \Nmeet you in some other way.
+Dialogue: 0,0:03:03.90,0:03:08.04,Main,LAST RISER A,0000,0000,0000,,Expanding influence on the world determined.
+Dialogue: 0,0:03:15.19,0:03:16.22,Main,KAI,0000,0000,0000,,What are you—?!
+Dialogue: 0,0:03:17.29,0:03:19.30,Main,RIKUGEN KYOKO,0000,0000,0000,,You should take that as well.
+Dialogue: 0,0:03:23.34,0:03:28.47,Main,LAST RISER A,0000,0000,0000,,Removing hero of the spirits, \NRikugen Kyoko's code from the world.
+Dialogue: 0,0:03:36.58,0:03:38.28,Main,RIKUGEN KYOKO,0000,0000,0000,,What a bothersome thing.
+Dialogue: 0,0:03:47.40,0:03:49.37,Main,LAST RISER A,0000,0000,0000,,Unexpected amount \Nof magical power detected.
+Dialogue: 0,0:03:49.91,0:03:52.71,Main,LAST RISER A,0000,0000,0000,,Zero Code completion in...
+Dialogue: 0,0:03:54.10,0:03:58.21,Main,RIKUGEN KYOKO,0000,0000,0000,,Universal Mirroring Finale: Light.
+Dialogue: 0,0:04:15.10,0:04:15.97,Main,JEANNE,0000,0000,0000,,That's...!
+Dialogue: 0,0:04:15.97,0:04:19.14,Main,BALMUNG,0000,0000,0000,,A stone statue of the hero of the celestials?!
+Dialogue: 0,0:04:20.22,0:04:21.76,Main,JEANNE,0000,0000,0000,,Please take command!
+Dialogue: 0,0:04:21.76,0:04:23.11,Main,BALMUNG,0000,0000,0000,,Jeanne?!
+Dialogue: 0,0:04:25.70,0:04:27.12,Main,RINNE,0000,0000,0000,,Are you okay, Kai?
+Dialogue: 0,0:04:27.66,0:04:28.59,Main,KAI,0000,0000,0000,,Rinne?
+Dialogue: 0,0:04:28.89,0:04:32.33,Main,RINNE,0000,0000,0000,,I placed a barrier around us \Nsince it was a huge explosion.
+Dialogue: 0,0:04:33.51,0:04:34.77,Main,KAI,0000,0000,0000,,What the...?
+Dialogue: 0,0:04:34.77,0:04:36.42,Main,KAI,0000,0000,0000,,Did Rikugen Kyoko do all this?
+Dialogue: 0,0:04:36.78,0:04:38.58,Main,RINNE,0000,0000,0000,,Yeah, most likely...
+Dialogue: 0,0:04:39.63,0:04:40.58,Main,KAI,0000,0000,0000,,Why?
+Dialogue: 0,0:04:41.21,0:04:43.38,Main,JEANNE,0000,0000,0000,,Kai! Rinne!
+Dialogue: 0,0:04:43.38,0:04:44.31,Main,KAI,0000,0000,0000,,Jeanne!
+Dialogue: 0,0:04:45.16,0:04:46.50,Main,JEANNE,0000,0000,0000,,You're safe?!
+Dialogue: 0,0:04:46.50,0:04:48.18,Main,KAI,0000,0000,0000,,Yeah! We're coming now!
+Dialogue: 0,0:04:49.43,0:04:50.51,Main,JEANNE,0000,0000,0000,,What a relief...
+Dialogue: 0,0:04:55.34,0:04:56.98,Main,KAI,0000,0000,0000,,After a blast like that, it's still...
+Dialogue: 0,0:05:11.37,0:05:12.47,Main,KAI,0000,0000,0000,,Let's go, Rinne!
+Dialogue: 0,0:05:13.69,0:05:16.30,Main,LAST RISER A,0000,0000,0000,,Continuing... deletion.
+Dialogue: 0,0:05:20.63,0:05:21.56,Main,JEANNE,0000,0000,0000,,Rinne!
+Dialogue: 0,0:05:21.86,0:05:25.09,Main,BALMUNG,0000,0000,0000,,Just what is that monster?
+Dialogue: 0,0:05:36.07,0:05:39.02,Main,LAST RISER A,0000,0000,0000,,Significant impact from taboo word detected.
+Dialogue: 0,0:05:39.02,0:05:40.52,Main,RINNE,0000,0000,0000,,N-No!
+Dialogue: 0,0:05:40.52,0:05:44.37,Main,LAST RISER A,0000,0000,0000,,Interference with new world \Nreaching dangerous levels.
+Dialogue: 0,0:05:44.37,0:05:45.30,Main,RINNE,0000,0000,0000,,N-No!
+Dialogue: 0,0:05:46.20,0:05:48.41,Main,LAST RISER A,0000,0000,0000,,Initiating deletion.
+Dialogue: 0,0:05:48.93,0:05:50.16,Main,RINNE,0000,0000,0000,,No!
+Dialogue: 0,0:06:06.79,0:06:09.26,Main,KAI,0000,0000,0000,,Don't you dare touch her!
+Dialogue: 0,0:06:10.19,0:06:14.22,Main,LAST RISER A,0000,0000,0000,,Increased resistance from the wielder \Nof the forbidden sword?
+Dialogue: 0,0:06:19.01,0:06:19.94,Main,KAI,0000,0000,0000,,Not yet!
+Dialogue: 0,0:06:36.93,0:06:38.54,Main,BALMUNG,0000,0000,0000,,Begin operation!
+Dialogue: 0,0:06:40.00,0:06:41.72,Main,FALIN,0000,0000,0000,,Kai! Cover Rinne!
+Dialogue: 0,0:06:45.12,0:06:46.36,Main,BALMUNG,0000,0000,0000,,Fire!
+Dialogue: 0,0:06:56.20,0:06:59.60,Main,REIREN,0000,0000,0000,,This spiritual flame arrow has absorbed \Nthe heat and magic that allows it
+Dialogue: 0,0:06:59.60,0:07:00.92,Main,REIREN,0000,0000,0000,,to burn for eternity. 　
+Dialogue: 0,0:07:01.42,0:07:03.90,Main,REIREN,0000,0000,0000,,It's the only one I managed to make.
+Dialogue: 0,0:07:03.90,0:07:05.36,Main,REIREN,0000,0000,0000,,Make sure you don't miss.
+Dialogue: 0,0:07:05.36,0:07:06.61,Main,JEANNE,0000,0000,0000,,I understand.
+Dialogue: 0,0:07:10.98,0:07:13.20,Main,JEANNE,0000,0000,0000,,Pierce through!
+Dialogue: 0,0:07:59.22,0:08:00.92,Main,BALMUNG,0000,0000,0000,,Don't let your guard down!
+Dialogue: 0,0:08:00.92,0:08:03.46,Main,BALMUNG,0000,0000,0000,,We still don't know what may happen!
+Dialogue: 0,0:08:06.75,0:08:10.81,Main,LAST RISER A,0000,0000,0000,,Lu xemille-l-phenoria xiss.
+Dialogue: 0,0:08:11.42,0:08:13.49,Main,LAST RISER A,0000,0000,0000,,Sez cia
+Dialogue: 0,0:08:14.02,0:08:18.88,Main,LAST RISER A,0000,0000,0000,,lisyapha peln lef Es.
+Dialogue: 0,0:08:20.43,0:08:21.68,Main,KAI,0000,0000,0000,,This is...
+Dialogue: 0,0:08:22.27,0:08:23.84,Main,RINNE,0000,0000,0000,,What a sad song...
+Dialogue: 0,0:08:25.15,0:08:30.58,Main,LAST RISER A,0000,0000,0000,,Eyen Es et shela alra hem
+Dialogue: 0,0:08:30.58,0:08:33.82,Main,LAST RISER A,0000,0000,0000,,meki ende bleiya.
+Dialogue: 0,0:08:41.40,0:08:42.82,Main,KAI,0000,0000,0000,,This is...
+Dialogue: 0,0:08:42.82,0:08:44.74,Main,KAI,0000,0000,0000,,World reincarnation?!
+Dialogue: 0,0:08:44.74,0:08:46.79,Main,FALIN,0000,0000,0000,,All soldiers, surround the target!
+Dialogue: 0,0:08:50.75,0:08:52.79,Main,RINNE,0000,0000,0000,,No, don't go!
+Dialogue: 0,0:08:52.79,0:08:54.77,Main,REIREN,0000,0000,0000,,Hey, are you okay?!
+Dialogue: 0,0:08:54.77,0:08:55.70,Main,JEANNE,0000,0000,0000,,Falin!
+Dialogue: 0,0:09:00.12,0:09:03.85,Main,LAST RISER A,0000,0000,0000,,Commence world reincarnation \Nsecond level shift.
+Dialogue: 0,0:09:20.52,0:09:22.24,Main,LAST RISER A,0000,0000,0000,,Authorization granted.
+Dialogue: 0,0:09:22.95,0:09:26.21,Main,LAST RISER A,0000,0000,0000,,Utilize higher-level ability \Nto perform "Alternate Code."
+Dialogue: 0,0:09:27.87,0:09:31.85,Main,LAST RISER A,0000,0000,0000,,Commence overwrite of "Strongest Hero."
+Dialogue: 0,0:09:55.72,0:09:57.05,Main,KAI,0000,0000,0000,,Sid.
+Dialogue: 0,0:10:00.49,0:10:01.99,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(350,0)\fnArial\bord1\c&HFFFFFF&\3c&HFFFFFF&\shad0\fs13\blur2\pos(150,250)\3a&HB0&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\3a&H80&}Me {\3c&HFFFFFF&\3a&HB0&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\3a&H80&}World{\3c&HFFFFFF&\3a&HB0&\bord1}?
+Dialogue: 0,0:10:03.49,0:10:05.00,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(350,0)\pos(490,250)\fnArial\bord1\c&H000000&\3c&HFFFFFF&\shad0\fs13\blur2}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2}Me {\3c&HFFFFFF&\c&H000000&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2}World{\c&H000000&\3c&HFFFFFF&\bord1}?
+Dialogue: 0,0:10:09.60,0:10:14.84,Main,RATH=IE,0000,0000,0000,,Sid, your mistake has disrupted our fate.
+Dialogue: 0,0:10:15.96,0:10:17.91,Main,RATH=IE,0000,0000,0000,,But I won't give up.
+Dialogue: 0,0:10:19.24,0:10:21.76,Main,RATH=IE,0000,0000,0000,,Even if everything in this world \Nfalls to pieces...
+Dialogue: 0,0:10:22.53,0:10:25.36,Main,RATH=IE,0000,0000,0000,,I'll make sure the mythical beasts are saved.
+Dialogue: 0,0:10:36.83,0:10:40.32,Main,SID AVATAR,0000,0000,0000,,Commence recording as Prophet Sid.
+Dialogue: 0,0:10:41.75,0:10:43.53,Main,KAI,0000,0000,0000,,Stop messing around, Last Riser!
+Dialogue: 0,0:10:47.67,0:10:50.00,Main,KAI,0000,0000,0000,,You're just copying his appearance.
+Dialogue: 0,0:10:50.35,0:10:52.14,Main,KAI,0000,0000,0000,,You have no right to use that name!
+Dialogue: 0,0:10:56.38,0:10:58.22,Main,RINNE,0000,0000,0000,,I hate you, too!
+Dialogue: 0,0:11:01.90,0:11:04.00,Main,RINNE,0000,0000,0000,,Don't make fun of Sid!
+Dialogue: 0,0:11:05.01,0:11:08.02,Main,SID AVATAR,0000,0000,0000,,Capture the final entity, Rinne.
+Dialogue: 0,0:11:09.98,0:11:11.00,Main,RINNE,0000,0000,0000,,Kai!
+Dialogue: 0,0:11:15.87,0:11:18.15,Main,KAI,0000,0000,0000,,Give her back!
+Dialogue: 0,0:11:36.75,0:11:37.92,Italics,KAI {M},0000,0000,0000,,Am I...
+Dialogue: 0,0:11:48.95,0:11:51.23,Flashback,JEANNE,0000,0000,0000,,Why do you train so much?
+Dialogue: 0,0:11:51.96,0:11:53.87,Flashback,KAI,0000,0000,0000,,Because it's my duty.
+Dialogue: 0,0:11:54.77,0:11:57.15,Flashback,JEANNE,0000,0000,0000,,Are you planning on becoming Sid, the Hero?
+Dialogue: 0,0:11:57.72,0:11:58.92,Flashback,KAI,0000,0000,0000,,No, that's not it.
+Dialogue: 0,0:11:59.39,0:12:00.88,Flashback,KAI,0000,0000,0000,,To me, Sid is...
+Dialogue: 0,0:12:04.01,0:12:05.84,Main,KAI,0000,0000,0000,,Sid is who I...
+Dialogue: 0,0:12:08.85,0:12:10.08,Main,KAI,0000,0000,0000,,Sid is...
+Dialogue: 0,0:12:16.18,0:12:18.22,Main,KAI,0000,0000,0000,,You're not Sid!
+Dialogue: 0,0:12:21.71,0:12:23.30,Main,KAI,0000,0000,0000,,Sid wanted to...
+Dialogue: 0,0:12:25.05,0:12:27.01,Main,KAI,0000,0000,0000,,save Rinne!
+Dialogue: 0,0:12:37.71,0:12:38.69,Main,KAI,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:48.87,0:12:50.14,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,You, mixed being.
+Dialogue: 0,0:12:50.14,0:12:51.80,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,You're not a part of any race.
+Dialogue: 0,0:12:51.80,0:12:53.72,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,Why were you even born?
+Dialogue: 0,0:12:53.72,0:12:55.23,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,What a chaotic smell.
+Dialogue: 0,0:12:55.23,0:12:56.68,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,Get out of the way, you mongrel!
+Dialogue: 0,0:12:56.68,0:12:58.34,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,You and your filthy life...
+Dialogue: 0,0:12:58.34,0:13:00.05,Flashback_Italics,MURMURING VOICE,0000,0000,0000,,There's no place for you.
+Dialogue: 0,0:13:00.67,0:13:02.59,Italics,ARSLA SOLAKA,0000,0000,0000,,You poor child.
+Dialogue: 0,0:13:02.94,0:13:03.92,Main,RINNE,0000,0000,0000,,You're wrong!
+Dialogue: 0,0:13:05.08,0:13:06.87,Main,RINNE,0000,0000,0000,,I hated everyone,
+Dialogue: 0,0:13:07.43,0:13:09.89,Main,RINNE,0000,0000,0000,,but now I like them a little bit...
+Dialogue: 0,0:13:10.40,0:13:13.37,Main,RINNE,0000,0000,0000,,All... because Kai will stay with me...
+Dialogue: 0,0:13:15.13,0:13:18.06,Main,RINNE,0000,0000,0000,,That's why I can keep going!
+Dialogue: 0,0:13:18.95,0:13:22.96,Main,RINNE,0000,0000,0000,,I'm not... a poor child!
+Dialogue: 0,0:13:36.96,0:13:37.89,Main,RINNE,0000,0000,0000,,Kai!
+Dialogue: 0,0:13:43.62,0:13:45.60,Main,KAI,0000,0000,0000,,Rinne, are you all right?
+Dialogue: 0,0:13:45.60,0:13:48.44,Main,RINNE,0000,0000,0000,,Yeah! I'm going to fight with you, Kai!
+Dialogue: 0,0:13:51.90,0:13:55.90,Main,KAI,0000,0000,0000,,What you copied was only Sid's powers!
+Dialogue: 0,0:14:01.52,0:14:04.19,Main,KAI,0000,0000,0000,,The one who inherited Sid's will...
+Dialogue: 0,0:14:05.86,0:14:06.95,Main,KAI,0000,0000,0000,,was me!
+Dialogue: 0,0:14:32.51,0:14:33.44,Main,RINNE,0000,0000,0000,,Kai!
+Dialogue: 0,0:14:34.18,0:14:35.43,Main,RINNE,0000,0000,0000,,Take it!
+Dialogue: 0,0:14:47.79,0:14:48.90,Main,KAI,0000,0000,0000,,This is...
+Dialogue: 0,0:14:50.42,0:14:52.84,Main,SID AVATAR,0000,0000,0000,,Fate will not change.
+Dialogue: 0,0:14:53.93,0:14:56.99,Main,SID AVATAR,0000,0000,0000,,World reincarnation will continue to cycle.
+Dialogue: 0,0:14:57.98,0:14:59.85,Main,KAI,0000,0000,0000,,This isn't fate!
+Dialogue: 0,0:15:02.27,0:15:04.31,Main,KAI,0000,0000,0000,,What changes the world
+Dialogue: 0,0:15:05.74,0:15:09.02,Main,KAI,0000,0000,0000,,has always been someone's resolve!
+Dialogue: 0,0:15:16.86,0:15:19.18,Main,SID AVATAR,0000,0000,0000,,Disabled... Sid...
+Dialogue: 0,0:15:19.80,0:15:21.84,Main,SID AVATAR,0000,0000,0000,,World... the race's...
+Dialogue: 0,0:15:39.73,0:15:41.40,Main,KAI,0000,0000,0000,,Is the world reincarnation...?
+Dialogue: 0,0:15:48.75,0:15:49.84,Main,KAI,0000,0000,0000,,Rinne!
+Dialogue: 0,0:16:27.38,0:16:28.31,Main,KAI,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:33.28,0:16:34.88,Main,RINNE,0000,0000,0000,,Help me.
+Dialogue: 0,0:16:50.59,0:16:51.65,Main,KAI,0000,0000,0000,,Rinne?
+Dialogue: 0,0:16:51.65,0:16:52.58,Main,RINNE,0000,0000,0000,,Kai?!
+Dialogue: 0,0:16:55.66,0:16:56.87,Main,KAI,0000,0000,0000,,H-Hey, Rinne?!
+Dialogue: 0,0:16:57.25,0:17:02.27,Main,RINNE,0000,0000,0000,,I'm so glad... I was scared you \Nweren't going to ever wake up...
+Dialogue: 0,0:17:03.62,0:17:05.75,Main,KAI,0000,0000,0000,,Seems I worried you.
+Dialogue: 0,0:17:07.63,0:17:12.04,Main,RINNE,0000,0000,0000,,Kai, do you know how I feel about you?
+Dialogue: 0,0:17:12.04,0:17:12.97,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:17:13.29,0:17:17.80,Main,RINNE,0000,0000,0000,,At first, I was just happy being with you.
+Dialogue: 0,0:17:18.43,0:17:23.08,Main,RINNE,0000,0000,0000,,I tolerated humans because \NI wanted to be with you,
+Dialogue: 0,0:17:23.08,0:17:26.52,Main,RINNE,0000,0000,0000,,and I was able to keep fighting \Nbecause you were by my side.
+Dialogue: 0,0:17:28.57,0:17:31.88,Main,RINNE,0000,0000,0000,,But now, I don't want to just be with you.
+Dialogue: 0,0:17:31.88,0:17:32.81,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:17:34.37,0:17:39.34,Main,RINNE,0000,0000,0000,,I want you to... like me, Kai.
+Dialogue: 0,0:17:41.19,0:17:45.98,Main,RINNE,0000,0000,0000,,What do you think of me?
+Dialogue: 0,0:17:46.63,0:17:47.86,Main,KAI,0000,0000,0000,,Well...
+Dialogue: 0,0:17:51.10,0:17:52.80,Main,JEANNE,0000,0000,0000,,Rinne, how's Kai...
+Dialogue: 0,0:17:56.20,0:17:57.13,Main,KAI,0000,0000,0000,,Oh...
+Dialogue: 0,0:17:57.68,0:18:00.39,Main,JEANNE {same time at Reiren},0000,0000,0000,,You shouldn't be doing stuff like that!
+Dialogue: 0,0:17:58.07,0:18:00.39,Main,REIREN,0000,0000,0000,,What do you think you guys are doing?!
+Dialogue: 0,0:18:00.39,0:18:02.93,Main,RINNE,0000,0000,0000,,Oh! Why did you have to come now?!
+Dialogue: 0,0:18:02.93,0:18:05.65,Main,JEANNE,0000,0000,0000,,Are you okay? You were asleep for three days.
+Dialogue: 0,0:18:05.65,0:18:06.43,Main,KAI,0000,0000,0000,,Three days?!
+Dialogue: 0,0:18:06.43,0:18:11.26,Main,REIREN,0000,0000,0000,,After you defeated Last Riser, \Nyou suddenly lost consciousness.
+Dialogue: 0,0:18:11.26,0:18:14.61,Main,JEANNE,0000,0000,0000,,We immediately brought you here \Nto the Yulun Rebel Army's hospital.
+Dialogue: 0,0:18:15.09,0:18:18.78,Main,JEANNE,0000,0000,0000,,Rinne woke up within a few hours, \Nbut, Kai, you were...
+Dialogue: 0,0:18:20.47,0:18:22.17,Main,KAI,0000,0000,0000,,I... see.
+Dialogue: 0,0:18:22.58,0:18:25.34,Main,JEANNE,0000,0000,0000,,Regardless, I'm glad you woke up.
+Dialogue: 0,0:18:25.34,0:18:26.56,Main,REIREN,0000,0000,0000,,You said it.
+Dialogue: 0,0:18:27.74,0:18:29.67,Main,REIREN,0000,0000,0000,,By the way... Rinne.
+Dialogue: 0,0:18:30.01,0:18:33.30,Main,REIREN,0000,0000,0000,,It's very unfair of you to take advantage \Nof Kai as soon as he wakes up.
+Dialogue: 0,0:18:33.30,0:18:36.08,Main,JEANNE,0000,0000,0000,,Y-Yeah, it's unfair! I trusted you!
+Dialogue: 0,0:18:36.08,0:18:37.63,Main,RINNE,0000,0000,0000,,I-It's fair!
+Dialogue: 0,0:18:38.01,0:18:41.52,Main,RINNE,0000,0000,0000,,You were holding Kai's hand for \Na long time last night, too, Jeannie!
+Dialogue: 0,0:18:41.52,0:18:42.70,Main,JEANNE,0000,0000,0000,,You were watching?!
+Dialogue: 0,0:18:42.70,0:18:46.12,Main,RINNE,0000,0000,0000,,Reiren didn't leave Kai's side at all either!
+Dialogue: 0,0:18:46.12,0:18:50.83,Main,REIREN,0000,0000,0000,,Th-That was only to give him treatment, \Nand I wasn't doing anything...
+Dialogue: 0,0:18:51.45,0:18:52.83,Main,KAI,0000,0000,0000,,What are they talking about?
+Dialogue: 0,0:19:17.93,0:19:20.63,Main,KAI,0000,0000,0000,,I didn't expect you to be all right.
+Dialogue: 0,0:19:20.63,0:19:23.75,Main,RINNE,0000,0000,0000,,Yeah, especially after that explosion...
+Dialogue: 0,0:19:25.09,0:19:26.72,Main,KAI,0000,0000,0000,,Rikugen Kyoko.
+Dialogue: 0,0:19:26.72,0:19:28.29,Main,RIKUGEN KYOKO,0000,0000,0000,,I'm not all right.
+Dialogue: 0,0:19:28.29,0:19:30.83,Main,RIKUGEN KYOKO,0000,0000,0000,,This is only because I'd split my core.
+Dialogue: 0,0:19:30.83,0:19:35.86,Main,RIKUGEN KYOKO,0000,0000,0000,,Unless I absorb a large amount of spirits \Nor an enormous amount of magic,
+Dialogue: 0,0:19:35.86,0:19:39.03,Main,RIKUGEN KYOKO,0000,0000,0000,,it'll take me 30 years \Nto completely recover.
+Dialogue: 0,0:19:39.77,0:19:41.28,Main,BALMUNG,0000,0000,0000,,You monster.
+Dialogue: 0,0:19:41.91,0:19:45.89,Main,BALMUNG,0000,0000,0000,,Make sure you keep the truce \Nagreement with the humans.
+Dialogue: 0,0:19:45.89,0:19:47.29,Main,RIKUGEN KYOKO,0000,0000,0000,,You're annoying.
+Dialogue: 0,0:19:47.29,0:19:52.69,Main,RIKUGEN KYOKO,0000,0000,0000,,If you think we broke our promise, \Nyou can just smash weak, little ol' Kyoko.
+Dialogue: 0,0:19:52.69,0:19:55.29,Main,BALMUNG,0000,0000,0000,,Weak? Look who's talking...
+Dialogue: 0,0:19:55.29,0:19:57.66,Main,REIREN,0000,0000,0000,,Listen up, human! Spirit!
+Dialogue: 0,0:19:58.18,0:20:00.29,Main,REIREN,0000,0000,0000,,If you damage this stone statue,
+Dialogue: 0,0:20:00.29,0:20:03.22,Main,REIREN,0000,0000,0000,,you will be making an enemy of \Nthe entire celestial race!
+Dialogue: 0,0:20:03.56,0:20:04.91,Main,BALMUNG,0000,0000,0000,,Of course.
+Dialogue: 0,0:20:04.91,0:20:08.83,Main,BALMUNG,0000,0000,0000,,We'll make this place \Noff-limits to all races.
+Dialogue: 0,0:20:08.83,0:20:10.40,Main,RIKUGEN KYOKO,0000,0000,0000,,Kyoko also agrees.
+Dialogue: 0,0:20:10.81,0:20:15.19,Main,RIKUGEN KYOKO,0000,0000,0000,,Right now, we must take priority in finding \Nout more about Last Riser and defeating it.
+Dialogue: 0,0:20:15.54,0:20:18.58,Main,JEANNE,0000,0000,0000,,And the lead we have is \Nwith the remaining hero, huh?
+Dialogue: 0,0:20:18.58,0:20:19.53,Main,KAI,0000,0000,0000,,Yeah...
+Dialogue: 0,0:20:20.27,0:20:24.60,Main,KAI,0000,0000,0000,,The hero of the mythical beasts, \Nthe Fang King Rath=IE.
+Dialogue: 0,0:20:29.99,0:20:34.68,Italics,ARSLA SOLAKA,0000,0000,0000,,The shift to the second level of \Nworld reincarnation has failed.
+Dialogue: 0,0:20:35.46,0:20:39.26,Italics,ARSLA SOLAKA,0000,0000,0000,,This was expected, since only one \NLast Riser's power was used for it...
+Dialogue: 0,0:20:41.49,0:20:45.71,Italics,ARSLA SOLAKA,0000,0000,0000,,Besides that... \Nthat child is continuing to awaken.
+Dialogue: 0,0:20:49.83,0:20:52.67,Italics,ARSLA SOLAKA,0000,0000,0000,,And the one who set it off was...
+Dialogue: 0,0:20:54.10,0:20:55.08,Main,SOLDIERS,0000,0000,0000,,All right!
+Dialogue: 0,0:20:55.08,0:20:55.94,Main,SOLDIERS,0000,0000,0000,,Is there some over there?
+Dialogue: 0,0:20:55.94,0:20:56.87,Main,SOLDIERS,0000,0000,0000,,Yes!
+Dialogue: 0,0:20:57.42,0:20:58.06,Main,SOLDIERS,0000,0000,0000,,Here you go.
+Dialogue: 0,0:20:58.06,0:20:58.99,Main,SOLDIERS,0000,0000,0000,,Whoa!
+Dialogue: 0,0:20:59.40,0:21:00.42,Main,SOLDIERS,0000,0000,0000,,Right?
+Dialogue: 0,0:21:06.65,0:21:07.74,Main,RINNE,0000,0000,0000,,Kai.
+Dialogue: 0,0:21:08.17,0:21:10.68,Main,RINNE,0000,0000,0000,,Do you think that the statue \Nof the celestial hero is...
+Dialogue: 0,0:21:11.23,0:21:12.99,Main,RINNE,0000,0000,0000,,the same as that?
+Dialogue: 0,0:21:13.71,0:21:15.12,Main,KAI,0000,0000,0000,,Yeah, could be.
+Dialogue: 0,0:21:16.28,0:21:19.34,Italics,ARSLA SOLAKA,0000,0000,0000,,World reincarnation will continue to cycle.
+Dialogue: 0,0:21:23.63,0:21:27.13,Italics,ARSLA SOLAKA,0000,0000,0000,,Yet still, Rinne, Kai...
+Dialogue: 0,0:21:27.75,0:21:32.33,Italics,ARSLA SOLAKA,0000,0000,0000,,How can you continue to resist fate?
+Dialogue: 0,0:21:39.41,0:21:42.63,Main,KAI,0000,0000,0000,,Honestly, I'm not sure either.
+Dialogue: 0,0:21:43.10,0:21:46.62,Main,KAI,0000,0000,0000,,It's just that... Sid entrusted me with this.
+Dialogue: 0,0:21:46.62,0:21:47.49,Main,RINNE,0000,0000,0000,,What?
+Dialogue: 0,0:21:48.36,0:21:52.70,Main,KAI,0000,0000,0000,,To protect you and end \Nthe Great War of the Five Races.
+Dialogue: 0,0:21:53.49,0:21:54.71,Main,RINNE,0000,0000,0000,,Kai!
+Dialogue: 0,0:21:57.89,0:21:58.85,Main,KAI,0000,0000,0000,,Let's go.
+Dialogue: 0,0:21:58.85,0:21:59.78,Main,RINNE,0000,0000,0000,,Yeah!
+Dialogue: 0,0:23:37.18,0:23:40.02,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(750,0)\pos(320,315)\fnArial\bord1\c&HFFFFFF&\3c&H000000&\shad0\fs26\fscy130\4c&H808080&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\blur2\shad0}Me {\3c&H000000&\blur0\bord1\shad0}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\blur2\shad0}World{\blur0\bord1\3c&H000000&}?
+
+ 
